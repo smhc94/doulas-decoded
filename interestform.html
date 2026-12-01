@@ -1,0 +1,113 @@
+<!Doctype html>
+<html lang ="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+	 content="width=device-width, initial-scale=1.0">
+	
+<title>Doula Interest and Connection Form</title>
+	<link rel="stylesheet" href="styles.css">
+	
+</head>
+
+<body>
+	<header>
+		<h1>Doula Family Support</h1>
+		<p>Learn more, explore options, and find support!</p>
+	</header>
+	<main>
+	<section class="intro">
+		<h2>Doula Interest and Connection form</h2>
+		
+		 <p>
+			 Are you interested in Learning more about doulas or getting connected to one? 
+			 Complete the form below to tell us more about the type of uspport you're interested in!
+		</p>
+		</section>
+		<div class="container">
+		<form action="#" method="get">
+			
+			<label for="fullname">Full Name</label>
+			<input type="text"
+				   id="fullname"
+				   name="fullname"
+				   placeholder="Enter your full name"
+				   
+				   required>
+			
+			<label for="Email Address"></label>
+			<input type="email"
+				   id="email"
+				   name="email"
+				   placeholder="Enter your email"
+			required>
+				   
+			<label for="Phone Number (Optional)"></label>
+			<input type="tel"
+				   id="phone"
+				   name="phone"
+				   placeholder="Enter your phone number">
+			
+			<fieldset>
+				
+			<legend>What are you interested in?</legend>
+			
+			<label class="choice">
+			<input type="radio"
+				   name="interest"
+				   value="learn"
+				   required> 
+				Learning more about Doulas
+			</label>
+				
+			<label class="choice">
+			<input type="radio"
+				   name="interest"
+				   value="connect"
+				   required> 
+				Getting connected to a Doula
+			</label>
+				
+			<label class="choice">
+			<input type="radio"
+				   name="interest"
+				   value="both"
+				   required> 
+				Both Learning and getting connected
+			</label>
+			</fieldset>
+			
+			<label for="support">
+			What type of support are you interested in?</label>
+			
+			<select id="support" name="support">
+			
+			<option value="">
+			Select an option
+			</option>
+				<option value="birth">
+				Pregnancy and Birth support</option>
+				
+				<option value="postpartum">
+				Postpartum Support</option>
+				
+				<option value="loss">
+				Pregnancy loss support</option>
+				
+				<option value="general">
+				General Information</option>
+				
+				<option value="unsure">
+				Not Sure yet</option>
+			
+			</select>
+			
+			<label for="message">Questions or Comments</label>
+			<textarea id="message" name="message"></textarea>
+			<input type="submit" value="Submit">
+			
+			</form>
+		</div>
+	</main>
+</body>
+</html>

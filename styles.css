@@ -1,0 +1,969 @@
+/* CSS Document */
+
+/* WEBSITE HEADER*/
+.site-header {
+    background-color: #DECAE9;
+    color:  #4629A2;
+    width: 100%;
+    position: relative;
+    z-index: 100;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+.header-container {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 15px 25px;
+    display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+/* LOGO */
+.site-logo {
+    display: flex;
+	flex-direction: row;
+    align-items: center;
+    gap: 2px;
+    color:  #FFFFFF;
+    text-decoration: none;
+    min-width: 0;
+	flex-shrink: 0;
+}
+.logo-image {
+    width: 180px;
+	max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color:  #331378;
+    line-height: 1.8;
+	text-align: center;
+}
+.logo span {
+    color:#3BDE16;
+}
+.site-logo:hover,
+.site-logo:hover .logo {
+    color:  #FFFFFF;
+}
+
+/* SITE NAME IN PAGE CONTENT */
+.site-name {
+    font-weight: bold;
+}
+
+/* STYLESHEET */
+* {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color:#F2D9FC ;
+    color: #3D1BA6;
+    margin: 0;
+    line-height: 2;
+    font-size: 22px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+a {
+    color: #3D1BA6;
+}
+a:hover {
+    color: #3BDE16;
+}
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+h1, h2, h3 {
+    color: #3D1BA6;
+    line-height: 1.25;
+	align-content: center;	
+}
+h1 {
+    font-size: clamp(1.7rem, 3vw, 2.5rem);
+    margin-top: 0;
+	margin-left: auto;
+	margin-right: auto;
+}
+h2 {
+    font-size: clamp(1.7rem, 3vw, 2.5rem);
+    margin-top: 0;
+	margin-left: auto;
+	margin-right: auto;
+}
+h3 {
+    font-size: clamp(1.7rem, 3vw, 2.5rem);
+    margin-top: 0;
+	margin-left: auto;
+	margin-right: auto;
+}
+p {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* HAMBURGER MENU */
+.menu {
+    background-color: #3BDE16;
+    color: #301174;
+    border: 2px solid #3BDE16;
+    border-radius: 8px;
+    padding: 8px 15px;
+    font-size: 28px;
+    line-height: 1.2;
+    cursor: pointer;
+    flex-shrink: 0;
+	order: 3;
+}
+.menu:hover {
+    background-color:  #FFFFFF;
+    border-color:  #FFFFFF;
+}
+.menu:focus-visible {
+    outline: 3px solid  #FFFFFF;
+    outline-offset: 4px;
+}
+
+/* NAV */
+.site-nav {
+    display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+	flex: 1;
+	order: 2;
+	background-color: transparent;
+    padding: 0;
+}
+
+/* JAVASCRIPT */
+.site-nav[hidden] {
+    display: none;
+}
+.site-nav a {
+    display: block;
+    color:  #301174;
+    text-decoration: none;
+    padding: 8px 6px;
+	white-space: nowrap;
+    border-radius: 6px;
+    font-size: 16px;
+	text-align: center;
+}
+.site-nav a:hover,
+.site-nav a:focus-visible {
+    background-color: #3BDE16;
+    color: #301174;
+}
+.site-nav a[aria-current="page"] {
+    background-color: #3BDE16;
+    color: #301174;
+    font-weight: bold;
+}
+
+/* BODY */
+main {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* HOMEPAGE-HERO */
+.hero {
+    width: 100%;
+    background-color: #F2D9FC;
+}
+.hero-title {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 45px 20px 10px;
+    text-align: center;
+    font-weight: bold;
+    color: #301174;
+}
+.hero-underline {
+    width: 125px;
+    height: 5px;
+    background-color: #3BDE16;
+    border-radius: 5px;
+    margin: 0 auto 30px;
+}
+.hero .container-fluid {
+    padding-left: 0;
+    padding-right: 0;
+}
+.hero .row {
+    margin-left: 0;
+    margin-right: 0;
+    align-items: stretch !important;
+}
+.hero-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #FAF1FF;
+    padding: clamp(30px, 5vw, 80px)!important;
+}
+.hero-copy h2{
+	font-size: 31px;
+	line-height: 1.5;
+	margin-bottom: 30px;
+	font-weight: normal;
+}
+.hero-copy h3{
+	font-size: 29px;
+	line-height: 1.6;
+	font-style: italic;
+	font-weight: normal;
+	margin-bottom: 0;
+}
+.hero-image {
+    padding: 0;
+    min-height: 400px;
+    overflow: hidden;
+    background-color: #DECAE9;
+}
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    display: block;
+    object-fit: cover;
+}
+.hero .actions:empty {
+    display: none;
+}
+.hero-copy strong {
+    font-weight: bold;
+}
+
+/* SPLIT-SCREEN STORY SECTIONS */
+.story {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    min-height: 480px;
+}
+.story .copy,
+.story .visual {
+    width: 50%;
+    flex: 1 1 50%;
+    min-width: 0;
+}
+.story .copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: clamp(30px, 5vw, 80px);
+    background-color: #FAF1FF;
+}
+.story .copy p {
+    max-width: 620px;
+}
+.story .visual {
+    position: relative;
+    overflow: hidden;
+    background-color: #F2D9FC;
+    min-height: 400px;
+}
+.story .visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    inset: 0;
+}
+
+/* ALT. SECTION BACKGROUNDS */
+.story:nth-of-type(even) .copy {
+    background-color: #F2D9FC;
+}
+
+/*  PAGE INTRO */
+.page-intro {
+    min-height: 500px;
+}
+.page-intro .copy {
+    background-color: #FAF1FF;
+}
+.page-intro h1 {
+    margin-bottom: 25px;
+}
+.page-intro p {
+    font-size: 20px;
+}
+
+/* MISSION STATEMENT */
+.doula-intro-section,
+.mission-section {
+    background-color: #FFFFFF;
+    padding: 65px 25px;
+    text-align: center;
+}
+.doula-intro-section .container,
+.mission-section .container {
+    max-width: 980px;
+}
+.doula-intro-section h2,
+.mission-section h2 {
+    margin-bottom: 22px;
+}
+.doula-intro-section p,
+.mission-section p {
+    margin-bottom: 20px;
+}
+.doula-intro-section .site-button,
+.mission-section .site-button {
+    margin: 8px 6px 0;
+}
+
+/* CONTENT */
+.doula-types-section,
+.content-section {
+    padding: 70px 25px;
+    background-color:  #FFFFFF;
+}
+.content-container {
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+}
+.doula-types-section h2,
+.content-section h2 {
+    margin-bottom: 22px;
+}
+.doula-types-section p,
+.content-section p {
+    max-width: none;
+}
+
+/* INFORMATION CARDS */
+.content-section .container {
+    max-width: 1140px;
+}
+.content-section .text-center + .row {
+    margin-top: 30px;
+}
+.info-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    padding: 30px 24px;
+    border-radius: 12px;
+    background-color: #FAF1FF;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+.info-card h3 {
+    font-size: 26px;
+    margin-bottom: 18px;
+}
+.info-card p {
+    flex-grow: 1;
+    margin-bottom: 25px;
+}
+.info-card .site-button {
+    margin-top: auto;
+}
+
+/* FREQUENTLY ASKED QUESTIONS*/
+.doula-types-section,
+.faq-section {
+	background-color: #FAF1FF;
+}
+.doula-types-list,
+.faq-list {
+	max-width: 900px;
+	margin: 30px auto;
+}
+.doula-type-item,
+.faq-item {
+	background-color: #FFFFFF;
+	border: 1px solid #D8C5E5;
+	border-radius: 8px;
+	padding: 18px 20px;
+	margin-bottom: 15px;
+}
+.doula-type-item summary,
+.faq-item summary {
+	color: #301174;
+	font-weight: bold;
+	cursor: pointer;
+}
+.doula-type-item summary:focus-visible,
+.faq-item summary:focus-visible {
+	outline: 3px solid #38DE16;
+	outline-offset: 3px;
+}
+.doula-type-item p,
+.faq-item p {
+	 margin: 15px 0 0;
+}
+.doula-type-item[open],
+.faq-item[open] {
+	border-color: #301174;
+}
+.faq-actions {
+	justify-content: center;
+}
+
+/*  BUTTONS AND ACTION LINKS */
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+.btn {
+    display: inline-block;
+    background-color: #3BDE16;
+    color: #301174;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    padding: 14px 24px;
+    border: 2px solid #3BDE16;
+    border-radius: 8px;
+    transition: background-color 0.2s ease,
+	            color 0.2s ease,
+	            transform 0.2s ease;
+}
+.btn:hover {
+    background-color: #301174;
+    color:  #FFFFFF;
+	border: 2px solid #301174;
+    transform: translateY( 2px);
+}
+.btn-secondary {
+    background-color: transparent;
+    color: #301174;
+    border-color: #301174;
+}
+.btn-secondary:hover {
+    background-color: #301174;
+    color:  #FFFFFF;
+}
+
+/* HOMEPAGE BUTTONS */
+.site-button {
+    background-color: #3BDE16;
+    border: 2px solid #3BDE16;
+    color: #301174;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 12px 22px;
+    white-space: normal;
+    text-decoration: none;
+}
+.site-button:hover,
+.site-button:focus-visible {
+    background-color: #301174;
+    border-color: #301174;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+.site-button.outline {
+    background-color: transparent;
+    border-color: #301174;
+    color: #301174;
+}
+.site-button.outline:hover,
+.site-button.outline:focus-visible {
+    background-color: #301174;
+    color: #FFFFFF;
+}
+
+/*  SUPPORT AND RESOURCES */
+.support-section {
+    background-color: #F2D9FC;
+    padding: 70px 25px;
+    text-align: center;
+}
+.support-section h2 {
+    margin-bottom: 20px;
+}
+.support-section p {
+    max-width: none;
+    margin: 0 auto 20px;
+}
+.support-section .actions {
+    justify-content: center;
+}
+
+/*  CONTACT FORM */
+.intro {
+    text-align: center;
+    margin-bottom: 25px;
+}
+form .container {
+    background-color:  #FFFFFF;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+form {
+    max-width: 750px;
+    margin: 30px auto;
+}
+form label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #777777;
+    border-radius: 6px;
+    background-color:  #FFFFFF;
+    color: #301174;
+    font-size: 16px;
+}
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+fieldset {
+    border: 1px solid #D8C5E5;
+    border-radius: 8px;
+    margin-top: 22px;
+    padding: 15px;
+}
+legend {
+    color: #3D1BA6;
+    font-weight: bold;
+    padding: 0 5px;
+}
+.choice {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 12px 0;
+    font-weight: normal;
+}
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #301174;
+}
+.choice input[type="radio"],
+.choice input[type="checkbox"] {
+    margin-top: 7px;
+    flex-shrink: 0;
+}
+.privacy {
+    color: #555555;
+    font-size: 14px;
+    margin-top: 15px;
+}
+input[type="submit"] {
+    background-color: #3BDE16;
+    color: #301174;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    width: 100%;
+}
+input[type="submit"]:hover {
+    background-color:#301174;
+    color:  #FFFFFF;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #3BDE16;
+    outline-offset: 3px;
+}
+
+/*  FOOTER */
+.site-footer {
+    background-color: #301174;
+    color:  #FFFFFF;
+    text-align: center;
+    padding: 50px 25px 25px;
+}
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.site-footer h2 {
+    color: #3BDE16;
+    margin-bottom: 15px;
+}
+.site-footer p {
+    max-width: 850px;
+    margin: 0 auto 20px;
+}
+
+/*  FOOTER NAVIGATION */
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 25px;
+    margin: 30px 0;
+}
+.footer-nav a {
+    color:  #FFFFFF;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+.footer-nav a:hover {
+    color: #3BDE16;
+}
+
+/*  HEALTH DISCLAIMER */
+.disclaimer {
+    border-top: 1px solid #D8C5E5;
+    border-bottom: 1px solid #D8C5E5;
+    padding: 25px 10px;
+    margin: 30px auto;
+}
+.disclaimer p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+.disclaimer a {
+    color: #3BDE16;
+}
+.copyright {
+    font-size: 14px;
+    margin-top: 25px;
+}
+@media screen and (max-width: 1200px) {
+	.header-container {
+		flex-wrap: wrap;	 
+	}
+	.site-nav {
+		flex: 0 0 100%;
+		order: 4;
+		flex-wrap: wrap;
+	}
+}
+
+/* TABLET RESPONSIVE LAYOUT */
+@media screen and (max-width: 900px) {
+  .header-container {
+        padding: 12px 20px;
+    }
+    .logo-image {
+        width: 180px;
+        height: auto;
+    }
+    .logo {
+        font-size: 22px;
+    }
+	.site-nav {
+		flex-direction: row;
+		align-items: center;
+		gap: 5px;
+		padding: 10px 15px;
+	}
+	.site-nav a {
+		width: auto;
+		text-align: center;
+	}
+    .story .copy {
+        padding: 35px;
+    }
+    .page-intro {
+        min-height: 400px;
+    }
+    .hero-title {
+        padding-top: 35px;
+    }
+    .hero-image,
+    .hero-image img {
+        min-height: 320px;
+    }
+    .doula-types-section,
+    .content-section,
+    .support-section {
+        padding: 50px 20px;
+    }
+}
+
+/*  MOBILE RESPONSIVE LAYOUT */
+@media screen and (max-width: 600px) {
+    body {
+        font-size: 17px;
+    }
+    .header-container {
+        padding: 12px 15px;
+        gap: 10px;
+    }
+    .logo-image {
+        width: 150px;
+        height: auto;
+    }
+    .logo {
+        font-size: 17px;
+    }
+    .menu {
+        font-size: 24px;
+        padding: 6px 12px;
+    }
+    .site-nav {
+		flex-direction: row;
+		justify-content: center;
+		align-items: center;
+		flex-wrap: wrap;
+		flex: 0 0 100%;
+		order: 4;
+		gap: 5px;
+		padding: 10px 15px;
+    }
+	.site-nav a {
+		width: auto;
+		text-align: center;
+		font-size: 16px;
+	}
+    .story {
+        flex-direction: column;
+        min-height: 0;
+    }
+    .story .copy,
+    .story .visual {
+        width: 100%;
+        flex: none;
+    }
+    .story .copy {
+        padding: 35px 22px;
+    }
+    .story .visual {
+        min-height: 260px;
+    }
+    .story .visual img {
+        position: absolute;
+    }
+    .page-intro {
+        min-height: 0;
+    }
+    .hero-title {
+        padding: 28px 18px 10px;
+        font-size: 30px;
+    }
+    .hero-underline {
+        margin-bottom: 20px;
+    }
+    .hero-copy {
+        padding: 32px 22px;
+    }
+    .hero-image,
+    .hero-image img {
+        min-height: 270px;
+    }
+    .doula-intro-section,
+    .mission-section {
+        padding: 45px 20px;
+    }
+    .doula-intro-section .site-button,
+    .mission-section .site-button {
+        display: block;
+        width: 100%;
+        margin: 12px 0 0;
+    }
+    .info-card {
+        padding: 26px 20px;
+    }
+    .page-intro p {
+        font-size: 20px;
+    }
+    h1 {
+        font-size: 30px;
+    }
+    h2 {
+        font-size: 28px;
+    }
+    h3 {
+        font-size: 26px;
+    }
+    .doula-types-section,
+    .content-section,
+    .support-section {
+        padding: 40px 20px;
+    }
+    .actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .btn {
+        width: 100%;
+    }
+    form {
+        margin: 15px auto;
+        padding: 0 12px;
+    }
+    form .container {
+        padding: 18px;
+    }
+    .footer-nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+    .site-footer {
+        padding: 40px 20px 20px;
+    }
+}
+
+/*  REDUCED MOTION ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    .btn {
+        transition: none;
+    }
+    .btn:hover {
+        transform: none;
+    }
+}
+
+/*  VIDEO AND CAPTION*/
+.doula-video-container,
+.video-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 25px auto;
+}
+.doula-video-container iframe,
+.video-container video,
+.video-container iframe {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 10px;
+}
+.video-description,
+.video-credit {
+    margin-top: 12px;
+    font-size: 16px;
+}
+
+/*  DOULA TYPES */
+.doula-slider {
+    width: 100%;
+    max-width: 1000px;
+    margin: 30px auto;
+    overflow: hidden;
+}
+.slider-track {
+    display: flex;
+    transition: transform 0.4s ease;
+}
+.slider-slide {
+    flex: 0 0 100%;
+    min-width: 0;
+    padding: 15px;
+    text-align: center;
+}
+.slider-slide img {
+    display: block;
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.slider-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+.slider-controls button {
+    background-color: #3BDE16;
+    color: #301174;
+    border: 2px solid #301174;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.slider-controls button:hover {
+    background-color: #301174;
+    color: #FFFFFF;
+}
+
+/*  DOULA DEFINITIONS */
+.doula-details {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 15px 20px;
+    background-color: #FAF1FF;
+    border: 1px solid #D8C5E5;
+    border-radius: 8px;
+}
+.doula-details summary {
+    color: #301174;
+    font-weight: bold;
+    cursor: pointer;
+}
+.doula-details p {
+    margin: 15px 0 0;
+}
+
+/*  CONTACT FORM */
+.form-message {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #301174;
+}
+
+/*  SMALL SCREEN VIDEO AND SLIDER */
+@media screen and (max-width: 600px) {
+    .slider-slide {
+        padding: 8px;
+    }
+    .slider-slide img {
+        max-height: 300px;
+    }
+    .slider-controls {
+        flex-wrap: wrap;
+    }
+}
+
+/*  REDUCED MOTION FOR SLIDER */
+@media (prefers-reduced-motion: reduce) {
+    .slider-track {
+        transition: none;
+    }
+}
+
+
+
+
+
